@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Box Explorer</string>
+
+    <!-- Notifications -->
+    <string name="upload_channel_name">File Uploads</string>
+    <string name="upload_channel_desc">Shows upload progress for Box files</string>
+    <string name="notif_uploading">Uploading %1$s</string>
+    <string name="notif_upload_complete">Upload complete</string>
+    <string name="notif_upload_failed">Upload failed</string>
+</resources>

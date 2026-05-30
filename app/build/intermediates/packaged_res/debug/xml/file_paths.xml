@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- FileProvider path configuration: exposes cache directory for external app editing -->
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Maps getCacheDir()/box_files/ to content:// URIs -->
+    <cache-path
+        name="box_cached_files"
+        path="box_files/" />
+</paths>

@@ -1,0 +1,38 @@
+[
+    {
+        "merged": "com.example.boxexplorer.app-merged_res-33:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.boxexplorer.app-main-35:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/Users/manhnguyen/.gradle/daemon/8.9/com.example.boxexplorer.app-merged_res-33:/layout_item_box_item.xml.flat",
+        "source": "/Users/manhnguyen/.gradle/daemon/8.9/com.example.boxexplorer.app-main-35:/layout/item_box_item.xml"
+    },
+    {
+        "merged": "/Users/manhnguyen/.gradle/daemon/8.9/com.example.boxexplorer.app-merged_res-33:/drawable_ic_folder.xml.flat",
+        "source": "/Users/manhnguyen/.gradle/daemon/8.9/com.example.boxexplorer.app-main-35:/drawable/ic_folder.xml"
+    },
+    {
+        "merged": "/Users/manhnguyen/.gradle/daemon/8.9/com.example.boxexplorer.app-merged_res-33:/layout_activity_main.xml.flat",
+        "source": "/Users/manhnguyen/.gradle/daemon/8.9/com.example.boxexplorer.app-main-35:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/manhnguyen/.gradle/daemon/8.9/com.example.boxexplorer.app-merged_res-33:/drawable_ic_file.xml.flat",
+        "source": "/Users/manhnguyen/.gradle/daemon/8.9/com.example.boxexplorer.app-main-35:/drawable/ic_file.xml"
+    },
+    {
+        "merged": "com.example.boxexplorer.app-merged_res-33:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.boxexplorer.app-main-35:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.boxexplorer.app-merged_res-33:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.boxexplorer.app-main-35:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/manhnguyen/.gradle/daemon/8.9/com.example.boxexplorer.app-merged_res-33:/drawable_ic_chevron_right.xml.flat",
+        "source": "/Users/manhnguyen/.gradle/daemon/8.9/com.example.boxexplorer.app-main-35:/drawable/ic_chevron_right.xml"
+    },
+    {
+        "merged": "/Users/manhnguyen/.gradle/daemon/8.9/com.example.boxexplorer.app-merged_res-33:/xml_file_paths.xml.flat",
+        "source": "/Users/manhnguyen/.gradle/daemon/8.9/com.example.boxexplorer.app-main-35:/xml/file_paths.xml"
+    }
+]

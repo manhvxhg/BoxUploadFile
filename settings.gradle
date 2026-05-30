@@ -1,0 +1,2 @@
+rootProject.name = "BoxFileExplorer"
+include ':app'
